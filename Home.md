@@ -1,1 +1,2 @@
-# Please Start From [Here](https://github.com/LakshyaKAChauhan/PlayerAnimator/wiki/Installation-Page)!
+## Contents:
+Installation Page - [Link](https://github.com/LakshyaKAChauhan/PlayerAnimator/wiki/Installation-Page)  
