@@ -1,1 +1,1 @@
-Welcome to the PlayerAnimator wiki!
+# Please Start From [Here](https://github.com/LakshyaKAChauhan/PlayerAnimator/wiki/Installation-Page)!
