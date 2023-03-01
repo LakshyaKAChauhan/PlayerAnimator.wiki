@@ -1,5 +1,6 @@
-## Contents:
-&emsp;--Installation Page - [Link](https://github.com/LakshyaKAChauhan/PlayerAnimator/wiki/Installation-Page)  
-&emsp;&emsp;----How To Install With Curse Maven  
-&emsp;&emsp;----How To Install From Mod File  
-&emsp;--How To Use - [Link](https://github.com/LakshyaKAChauhan/PlayerAnimator/wiki/Installation-Page)  
+## Welcome, This Is The 📖 Wiki For Using This Mod As A Dependency For Your Project.
+#### Here's How To Get Started, An Basic Overview Of What You Should Do.
+Step 1. Install This Mod In Your Project
+Step 2. Use This Library, For E.G: Making A New Walking Animation
+Step 3. Release Your Mod
+Step 4. Get Your Downloads Stats Rise On CurseForge, Get Happy And Make A Party And Invite Me :D
